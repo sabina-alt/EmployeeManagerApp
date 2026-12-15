@@ -12,6 +12,7 @@ namespace EmployeeManagerApp.Data
         }
 
         public DbSet<Employee> Employees { get; set; }
+        public DbSet<Equipment> Equipment { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
